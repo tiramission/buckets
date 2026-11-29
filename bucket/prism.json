@@ -1,10 +1,10 @@
 {
-    "version": "1.2.11",
+    "version": "1.2.12",
     "description": "The fast, beautiful, open-source download manager for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, crash-safe resume.",
     "homepage": "https://github.com/FortoGraphy/prism-download-manager",
     "license": "MIT",
-    "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.2.11/Prism-1.2.11-windows-x64-portable.zip",
-    "hash": "8dd6bd20347631ab16db582c5567a285d9e26a025df7167cbabe0a249430cf43",
+    "url": "https://github.com/FortoGraphy/prism-download-manager/releases/download/v1.2.12/Prism-1.2.12-windows-x64-portable.zip",
+    "hash": "2977e816013e552854fa028c248f6edf88498ae12b592629168c98ac058fee06",
     "checkver": "github",
     "persist": "data",
     "shortcuts": [
