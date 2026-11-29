@@ -1,0 +1,45 @@
+{
+    "version": "0.2.7",
+    "description": "Portable GPU-accelerated macOS VM launcher for Windows.",
+    "homepage": "https://github.com/Nwflower/Reims-Go",
+    "license": "Apache-2.0",
+    "url": "https://github.com/Nwflower/Reims-Go/releases/download/v0.2.7/reims-go-v0.2.7-windows-amd64.zip",
+    "hash": "05f93028378dfe6657c4980caa66756a00ddabd8d00318fa2302a8ff72d01800",
+    "bin": [
+        [
+            "reims-go-v0.2.7-windows-amd64.exe",
+            "reims-go"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "reims-go-v0.2.7-windows-amd64.exe",
+            "Reims-Go"
+        ]
+    ],
+    "notes": [
+        "首次启动时可选择数据目录。有 D 盘时默认建议 D:\\Data\\reims-go，否则使用 %USERPROFILE%\\reims-go-data。",
+        "数据目录包含 reims-go.json、运行时（runtimes）、配置（config）、插件（plugins）、镜像（images）、缓存（cache）、临时文件（tmp）和共享文件（shared）。",
+        "虚拟机默认位于数据目录下的 data\\reims-ctl\\vms，创建时可另选路径。安装镜像下载到 data\\reims-ctl\\installers。",
+        "所选数据目录记录在 %APPDATA%\\reims-go\\location.json。使用导出 SSH 配置或 Remote-SSH 功能时，还会更新 %USERPROFILE%\\.ssh\\config。"
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/Nwflower/Reims-Go/releases/download/v$version/reims-go-v$version-windows-amd64.zip",
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        },
+        "bin": [
+            [
+                "reims-go-v$version-windows-amd64.exe",
+                "reims-go"
+            ]
+        ],
+        "shortcuts": [
+            [
+                "reims-go-v$version-windows-amd64.exe",
+                "Reims-Go"
+            ]
+        ]
+    }
+}
