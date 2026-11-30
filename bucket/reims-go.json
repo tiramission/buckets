@@ -1,19 +1,19 @@
 {
-    "version": "0.2.7",
+    "version": "0.2.8",
     "description": "Portable GPU-accelerated macOS VM launcher for Windows.",
     "homepage": "https://github.com/Nwflower/Reims-Go",
     "license": "Apache-2.0",
-    "url": "https://github.com/Nwflower/Reims-Go/releases/download/v0.2.7/reims-go-v0.2.7-windows-amd64.zip",
-    "hash": "05f93028378dfe6657c4980caa66756a00ddabd8d00318fa2302a8ff72d01800",
+    "url": "https://github.com/Nwflower/Reims-Go/releases/download/v0.2.8/reims-go-v0.2.8-windows-amd64.zip",
+    "hash": "f7922610362a993aa1177062b6b6610cb6ddacebeeab857b8e020208a9dac8ab",
     "bin": [
         [
-            "reims-go-v0.2.7-windows-amd64.exe",
+            "reims-go-v0.2.8-windows-amd64.exe",
             "reims-go"
         ]
     ],
     "shortcuts": [
         [
-            "reims-go-v0.2.7-windows-amd64.exe",
+            "reims-go-v0.2.8-windows-amd64.exe",
             "Reims-Go"
         ]
     ],
