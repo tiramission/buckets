@@ -1,16 +1,16 @@
 {
-    "version": "0.4.11",
+    "version": "0.4.12",
     "description": "A mihomo proxy client with routes, providers and system proxy takeover.",
     "homepage": "https://bowel.dev",
     "license": "PolyForm-Noncommercial-1.0.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/21stware/bowel/releases/download/v0.4.11/bowel-0.4.11-windows-amd64.tar.gz",
-            "hash": "1f3d9d5c093dd004ea3f35b657c84486d45dee9784617694050cc0ce9ec031ca"
+            "url": "https://github.com/21stware/bowel/releases/download/v0.4.12/bowel-0.4.12-windows-amd64.tar.gz",
+            "hash": "66704d7a1faeefd51623f19c75b7b35bca5220ea677fabd40d8b76044f74c601"
         },
         "arm64": {
-            "url": "https://github.com/21stware/bowel/releases/download/v0.4.11/bowel-0.4.11-windows-arm64.tar.gz",
-            "hash": "1947798bbc4abcb6a77d4867f4f273b983e21bcb0e311c8288358a2874aa655e"
+            "url": "https://github.com/21stware/bowel/releases/download/v0.4.12/bowel-0.4.12-windows-arm64.tar.gz",
+            "hash": "f8837b3f762c0d228c76a8cb09be719b46c3ede270da506a574f8faef692c370"
         }
     },
     "notes": [
