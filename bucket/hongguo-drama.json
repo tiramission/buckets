@@ -1,17 +1,17 @@
 {
-    "version": "8.6",
+    "version": "8.8",
     "description": "红果短剧 - 开源短剧播放器与下载器，支持红果/西饭/河马三来源搜索、选集下载、连续播放与分集合并。",
     "homepage": "https://github.com/jackotom/hongguo-drama-mac",
     "license": "GPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jackotom/hongguo-drama-mac/releases/download/v8.6/hongguo-downloader-8.6-win-x64.exe",
-            "hash": "162f09274e77733ccf37479afdb0a96a35241fad1a6b6f7d14b4fcc31d54a71b"
+            "url": "https://github.com/jackotom/hongguo-drama-mac/releases/download/v8.8/hongguo-downloader-8.8-win-x64.exe",
+            "hash": "96ff8c33b18399970ebc7899211c5017432317eba3265d75388bf166af637770"
         }
     },
     "shortcuts": [
         [
-            "hongguo-downloader-8.6-win-x64.exe",
+            "hongguo-downloader-8.8-win-x64.exe",
             "红果短剧"
         ]
     ],
