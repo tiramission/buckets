@@ -1,10 +1,10 @@
 {
-    "version": "0.8.1",
+    "version": "0.9.0",
     "description": "NSH runs modules written in TSX — natively on iOS, Android, macOS, Windows, Linux, GPUI and the web",
     "homepage": "https://github.com/longbridge/nsh",
     "license": "Apache-2.0",
-    "url": "https://github.com/longbridge/nsh/releases/download/v0.8.1/nsh-windows-x86_64.zip",
-    "hash": "8f9f818b5fa36c576adc910689842fe241c919b59fe4fff51d45caacda79d274",
+    "url": "https://github.com/longbridge/nsh/releases/download/v0.9.0/nsh-windows-x86_64.zip",
+    "hash": "2fded0e8d9634a81e4d9cabba297a7e1a17786664f318eb19851c873e856a8c4",
     "extract_dir": "nsh",
     "bin": "bin/nsh.exe",
     "checkver": "github",
