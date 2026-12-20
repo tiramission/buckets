@@ -1,10 +1,10 @@
 {
-    "version": "0.1.18",
+    "version": "0.1.19",
     "description": "Easily create full virtual machines that are sandboxed for development or computer use models.",
     "homepage": "https://github.com/jamesstringer90/appsandbox",
     "license": "MIT",
-    "url": "https://github.com/jamesstringer90/appsandbox/releases/download/v0.1.18/AppSandbox-0.1.18-win-x64.zip",
-    "hash": "eb57cdf118b14b75d51774bfb28a2ccd29f10f3ad3174c8015a27aa92eb224e0",
+    "url": "https://github.com/jamesstringer90/appsandbox/releases/download/v0.1.19/AppSandbox-0.1.19-win-x64.zip",
+    "hash": "35dc3063b48230121124978e615a78aaa531dd6b0e1e94ad78a2491858c59709",
     "bin": "iso-patch.exe",
     "shortcuts": [
         [
