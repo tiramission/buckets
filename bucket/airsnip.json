@@ -1,10 +1,10 @@
 {
-    "version": "1.2.2",
+    "version": "1.2.3",
     "description": "Lightweight native Windows screenshot and annotation tool: tray-resident, ~1 MB single exe, built in Rust.",
     "homepage": "https://github.com/bd-dxg/airsnip",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/bd-dxg/airsnip/releases/download/v1.2.2/airsnip-v1.2.2-win-x64.zip",
-    "hash": "65d4588a3a5165b2d0315a203f17a45924f3f4e195b35ebddbcc7ac1993a4f04",
+    "url": "https://github.com/bd-dxg/airsnip/releases/download/v1.2.3/airsnip-v1.2.3-win-x64.zip",
+    "hash": "4b5c4ce57ff06bad6b02081535d2510922033d1fa0c97ae018fbe7d8b2eeebc3",
     "notes": [
         "AirSnip runs elevated (its exe manifest requires administrator), so a UAC prompt appears on every launch.",
         "Its built-in updater overwrites the exe in place, which conflicts with Scoop version tracking.",
