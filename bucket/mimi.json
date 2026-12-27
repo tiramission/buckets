@@ -1,0 +1,18 @@
+{
+    "version": "1.8.13",
+    "description": "Live bilingual captions for videos, meetings and in-person conversations. 看视频、开会或当面交谈时，实时显示双语字幕。",
+    "homepage": "https://github.com/yuxino/Mimi",
+    "license": "MIT",
+    "url": "https://github.com/yuxino/Mimi/releases/download/v1.8.13/mimi_1.8.13_x64-portable.zip",
+    "hash": "2e4f90a90709563929a5f9e8c0f40a0cbe58ca820c9687c20d90d4168c118702",
+    "checkver": "github",
+    "shortcuts": [
+        [
+            "mimi.exe",
+            "Mimi"
+        ]
+    ],
+    "autoupdate": {
+        "url": "https://github.com/yuxino/Mimi/releases/download/v$version/mimi_$version_x64-portable.zip"
+    }
+}
