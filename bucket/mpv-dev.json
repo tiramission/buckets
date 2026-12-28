@@ -1,17 +1,17 @@
 {
-    "version": "20261227-git-5338090dfa",
+    "version": "20261228-git-ec8b33a694",
     "description": "Development files for libmpv (libmpv-2.dll, headers and import library)",
     "homepage": "https://mpv.io",
     "license": "LGPL-2.1-or-later,GPL-2.0-or-later",
     "notes": "The install directory is added to PATH so libmpv-based players can load 'libmpv-2.dll' from it.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zhongfly/mpv-winbuild/releases/download/2026-12-27-5338090dfa/mpv-dev-x86_64-20261227-git-5338090dfa.7z",
-            "hash": "c08577024fb8e4ab89136b33492489ec344af22a433e3542c1ac0c69f1707089"
+            "url": "https://github.com/zhongfly/mpv-winbuild/releases/download/2026-12-28-ec8b33a694/mpv-dev-x86_64-20261228-git-ec8b33a694.7z",
+            "hash": "045c8f1af95b54bb61a4b4d8a2a64e9c991549e88ddc420fc660c318110164f9"
         },
         "arm64": {
-            "url": "https://github.com/zhongfly/mpv-winbuild/releases/download/2026-12-27-5338090dfa/mpv-dev-aarch64-20261227-git-5338090dfa.7z",
-            "hash": "aa79c3c156b5299f5b5ac11cc81e9c0fec3b8b3391c0fc8aae33d752fea86295"
+            "url": "https://github.com/zhongfly/mpv-winbuild/releases/download/2026-12-28-ec8b33a694/mpv-dev-aarch64-20261228-git-ec8b33a694.7z",
+            "hash": "bcc6b4fe56c2e81c729d29aee9744753e6c9cd4cabe671e215a24a0ab14f6a9c"
         }
     },
     "env_add_path": ".",
