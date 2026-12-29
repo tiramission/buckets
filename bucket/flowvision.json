@@ -1,13 +1,13 @@
 {
-    "version": "1.20.0",
+    "version": "1.21.0",
     "description": "A fast, native Windows image and video viewer and library built with Go and MyGo.",
     "homepage": "https://github.com/tiramission/FlowVision-Windows",
     "license": "GPL-3.0-only",
     "notes": "Settings, fonts, logs, and thumbnail caches live in the data folder, which Scoop keeps across updates.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tiramission/FlowVision-Windows/releases/download/v1.20.0/flowvision-1.20.0-windows-amd64.tar.gz",
-            "hash": "35817ce0a4e077d96da79f7ab7fafacd73f86f9bdcc757ea499731093ce097f7"
+            "url": "https://github.com/tiramission/FlowVision-Windows/releases/download/v1.21.0/flowvision-1.21.0-windows-amd64.tar.gz",
+            "hash": "662066308e8c356af47c00f29fc9f34068d5188d4c4b2ea2cddefa4b0aed489a"
         }
     },
     "shortcuts": [
