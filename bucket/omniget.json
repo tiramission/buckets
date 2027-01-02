@@ -1,26 +1,20 @@
 {
-    "version": "0.16.6",
+    "version": "1.0.6",
     "description": "Open-source download manager for courses, YouTube, music and 1,800+ sites, built with Tauri, Rust and Svelte.",
-    "homepage": "https://github.com/OpenSelena/omniget",
+    "homepage": "https://github.com/tonhowtf/omniget",
     "license": "GPL-3.0",
-    "url": "https://github.com/OpenSelena/omniget/releases/download/v0.16.6/omniget_0.16.6_x64-portable.exe",
-    "hash": "5db562c2532a19161424444fdc2e2822eff4fe8f9f9f087135cf08dd00fd2241",
+    "url": "https://github.com/tonhowtf/omniget/releases/download/v1.0.6/omniget_1.0.6_x64-portable.zip",
+    "hash": "33694bd28fa402b92aae047407eac66ac7fabd0b672a156904af0e0eeb0573be",
     "shortcuts": [
         [
-            "omniget_0.16.6_x64-portable.exe",
+            "omniget.exe",
             "OmniGet"
         ]
     ],
     "checkver": {
-        "github": "https://github.com/OpenSelena/omniget"
+        "github": "https://github.com/tonhowtf/omniget"
     },
     "autoupdate": {
-        "url": "https://github.com/OpenSelena/omniget/releases/download/v$version/omniget_$version_x64-portable.exe",
-        "shortcuts": [
-            [
-                "omniget_$version_x64-portable.exe",
-                "OmniGet"
-            ]
-        ]
+        "url": "https://github.com/tonhowtf/omniget/releases/download/v$version/omniget_$version_x64-portable.zip"
     }
 }
